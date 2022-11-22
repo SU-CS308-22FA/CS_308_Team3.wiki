@@ -1,0 +1,1 @@
+![View Teams Diagram](https://user-images.githubusercontent.com/75183198/203384427-a039af3b-4fa4-4f40-9f3a-9dad4019d8d0.png)
