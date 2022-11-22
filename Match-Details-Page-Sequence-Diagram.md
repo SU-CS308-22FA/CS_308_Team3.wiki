@@ -1,1 +1,1 @@
-![Match Details Page Sequence Diagram](https://user-images.githubusercontent.com/68386519/203409297-8ecf2ce9-3e31-4bd9-9755-211f31f5b0a6.png)
+![Match Details Page Sequence Diagram](https://user-images.githubusercontent.com/68386519/203409887-4942a3c9-d0f6-465b-b966-078ef24f9deb.png)
