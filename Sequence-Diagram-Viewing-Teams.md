@@ -1,1 +1,1 @@
-![View Teams Diagram](https://user-images.githubusercontent.com/75183198/203384427-a039af3b-4fa4-4f40-9f3a-9dad4019d8d0.png)
+![View Teams Diagram](https://user-images.githubusercontent.com/75183198/203503809-b41097d5-b48c-4559-ada4-beb99f03e951.png)
